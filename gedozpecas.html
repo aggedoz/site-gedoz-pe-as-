@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gedoz Performance - Catálogo de Peças Especiais</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000000;
+            color: #e0e0e0;
+            line-height: 1.6;
+        }
+        .header {
+            background-color: #000000;
+            color: #fff;
+            padding: 30px 0;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+        .header p {
+            margin: 10px 0 0;
+            font-size: 1.4em;
+            color: #ccc;
+        }
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            padding: 40px 0;
+        }
+        .section {
+            background: #111111;
+            padding: 30px;
+            margin-bottom: 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
+            border: 1px solid #333333;
+        }
+        .section h2 {
+            color: #ff4500;
+            border-bottom: 2px solid #ff4500;
+            padding-bottom: 15px;
+            margin-bottom: 25px;
+            text-align: center;
+            font-size: 2.2em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background: #222222;
+            border: 1px solid #444444;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .product-card img {
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            object-fit: contain;
+            padding: 15px;
+            box-sizing: border-box;
+        }
+        .product-info {
+            padding: 15px;
+            color: #e0e0e0;
+            flex-grow: 1;
+        }
+        .product-info h3 {
+            margin-top: 10px;
+            color: #ffdab9;
+            font-size: 1.3em;
+            min-height: 40px;
+        }
+        .product-info p {
+            font-size: 0.95em;
+            color: #bbb;
+            min-height: 60px;
+        }
+        .btn {
+            display: block;
+            background: #ff4500;
+            color: #fff;
+            padding: 12px 20px;
+            text-decoration: none;
+            border-radius: 6px;
+            margin: 15px auto;
+            max-width: 80%;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            font-weight: bold;
+        }
+        .btn:hover {
+            background-color: #e63900;
+            transform: translateY(-2px);
+        }
+        .footer {
+            background-color: #000000;
+            color: #aaa;
+            padding: 30px 0;
+            text-align: center;
+            border-top: 1px solid #222;
+        }
+        .footer-content {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .footer-content div {
+            flex: 1;
+            min-width: 200px;
+        }
+        .footer-content h4 {
+            color: #ff4500;
+            text-transform: uppercase;
+            border-bottom: 2px solid #ff4500;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+        .footer a {
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer a:hover {
+            color: #ff4500;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>Gedoz Performance e Auto Peças</h1>
+        <p>Experiência Premium em Performance Automotiva.</p>
+    </header>
+
+    <div class="container">
+        
+        <section class="section">
+            <h2>Para-choques de Alta Performance</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://someacessorios.com.br/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/0/1/01.1para-choque_traseiro_bmw_s_rie_3_e90_m-sport_m3_vo6.jpg" alt="Para-choque BMW M-Sport">
+                    <div class="product-info">
+                        <h3>Para-choque M-Sport BMW</h3>
+                        <p>Design agressivo e aerodinâmico para a série 3 (F30). Fabricado em plástico ABS de alta qualidade, pronto para pintura.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.tcdn.com.br/img/img_prod/1141113/para_choque_dianteiro_classe_a_w177_a45_19_269_1_b85f13749ea3a232af9ab98bd68b1183.jpg" alt="Para-choque Mercedes AMG Line">
+                    <div class="product-info">
+                        <h3>Para-choque AMG Line Mercedes</h3>
+                        <p>Compatível com a Classe A (W177). Melhora a estética e a refrigeração do motor. Inclui grades e acabamentos.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.tcdn.com.br/img/img_prod/1383141/parachoque_golf_rline_mk75_para_mk7_2014_a_2017_1_20250728225509_9271e73cce0f.jpeg" alt="Para-choque Golf MK7 R-Line">
+                    <div class="product-info">
+                        <h3>Para-choque R-Line Golf MK7/7.5</h3>
+                        <p>Transforme o visual do seu Golf. Material resistente e encaixe perfeito. Ideal para um upgrade visual.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Faróis Importados</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_669940-MLB53862411638_022023-F-farol-led-golf-gti-mk7-winpower.webp" alt="Farol Full LED Golf MK7">
+                    <div class="product-info">
+                        <h3>Farol Full LED para Golf MK7</h3>
+                        <p>Tecnologia LED de última geração para Golfs que saíram com halogênio. Melhora a visibilidade e o visual do carro.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912802-MLB92322275905_092025-F-farol-bmw-serie-3-318i-320i-325i-2013-2014-15-xenon-direito.webp" alt="Farol BMW Iconic Lights">
+                    <div class="product-info">
+                        <h3>Farol BMW "Iconic Lights"</h3>
+                        <p>Faróis com o famoso design de anéis de LED. Dê um toque de exclusividade ao seu BMW.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="section">
+            <h2>Aerofólios e Acessórios</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_836299-MLB73686676832_012024-F.webp" alt="Aerofólio Golf R">
+                    <div class="product-info">
+                        <h3>Aerofólio Estilo Golf R</h3>
+                        <p>Ideal para Golf MK7/7.5. Adiciona um toque esportivo e melhora a estabilidade em alta velocidade. Instalação simples.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://http2.mlstatic.com/D_NQ_NP_2X_977106-MLB89594829976_082025-F.webp" alt="Spoiler de Carbono BMW">
+                    <div class="product-info">
+                        <h3>Spoiler de Carbono para BMW</h3>
+                        <p>Spoiler de mala em fibra de carbono para BMW série 3 e 4. Leve, durável e com acabamento impecável.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>Rodas Esportivas</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="https://images.tcdn.com.br/img/img_prod/1383141/rodas_bbs_aro_18_5x112_grafite_gloss_1899_2_8492c394e7e0d7ab5c6fbea58ab8a6ac.png" alt="Roda Esportiva Aro 18">
+                    <div class="product-info">
+                        <h3>Jogo de Rodas Aro 18</h3>
+                        <p>Modelo forjado, super leve e resistente. Diversas furações disponíveis para carros premium.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+                <div class="product-card">
+                    <img src="https://images.tcdn.com.br/img/img_prod/1002931/jogo_rodas_mercedes_amg_20x8595_5x112_preto_brilha_1_20250825172657_f21c10919be0.jpg" alt="Roda Aro 20 Mercedes">
+                    <div class="product-info">
+                        <h3>Rodas Aro 20 AMG para Mercedes</h3>
+                        <p>Design clássico AMG. Perfeito para dar um upgrade no visual e na performance de modelos da Mercedes.</p>
+                        <a href="#" class="btn">Ver Detalhes</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div>
+                <h4>Contato</h4>
+                <p>Telefone: (51) 99999-9999</p>
+                <p>E-mail: contato@gedozperformance.com.br</p>
+                <p>Endereço: Montenegro, RS</p>
+            </div>
+            <div>
+                <h4>Redes Sociais</h4>
+                <p><a href="#">Instagram</a></p>
+                <p><a href="#">Facebook</a></p>
+                <p><a href="#">YouTube</a></p>
+            </div>
+        </div>
+        <br>
+        <p>&copy; 2025 Gedoz Performance. Todos os direitos reservados.</p>
+    </footer>
+
+</body>
+</html>
